@@ -20,3 +20,7 @@ Before material changes inspect actual code, requirements, tests, decisions and 
 ## Research leads (recheck at adoption)
 - https://developer.android.com/training/testing/fundamentals
 - https://agilealliance.org/glossary/tdd/
+
+## Proportional course exercise qualification (NOT_RUN)
+
+Identify one actual lesson, its stated objective and the existing source/Gradle versions before selecting tests. A simple implemented UI exercise can be checked with a fictional input, expected visible outcome and one empty/invalid input if relevant; equivalent implementation and layout are acceptable when the learning goal is preserved. Use native unit or instrumentation checks only where supported, and a device walkthrough when behavior is platform-dependent. Record lesson, revision, environment and observed result; unsupported dependencies are BLOCKED. Do not force migration, add architecture layers or claim an entire course has been tested. [Android testing](https://developer.android.com/training/testing/fundamentals).
